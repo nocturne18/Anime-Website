@@ -1,0 +1,86 @@
+﻿html {
+	/*調背景和字體、字體顏色*/
+	background-color: #333333;
+	color: #DFDDDD;
+	font-family: 微軟正黑體;
+}
+a:hover {    /*整個網站的超連結樣式*/
+	background-color: #FF9966;
+	text-decoration: none;
+}
+a:link {     /*整個網站的超連結樣式*/
+	color: #E7E6E6;
+	text-decoration: none;
+}
+a:visited {  /*整個網站的超連結樣式*/
+	color: #E7E6E6;
+	text-decoration: none;
+}
+
+#website-title {  /*最上方網站名稱的地方*/
+	text-align: center;
+	font-size: xx-large;
+	font-family: 微軟正黑體;
+	font-weight: bolder;
+	vertical-align: middle;
+	color: #CCCCCC;
+}
+
+/*p的區段左右對齊*/
+p {
+	text-align: justify;
+}
+/*下方footer區段的css*/
+footer {
+	height: 50px;
+	text-align: center;
+	vertical-align: text-bottom;
+	font-size: small;
+	color: #CCCCCC;
+	margin-top: 100px;
+}
+
+footer hr {
+	width: 60%;
+	text-align: center;
+	border: 1px solid #929292;
+}
+
+footer p {
+	line-height: 0.5;
+	text-align: center;
+}
+
+/*Home Page的css*/
+/*大格的區塊*/
+.homepage-block {
+	border: 1px solid #595959;
+	background-color: #262626;
+	padding: 8px 20px 8px 20px;
+	text-align: center;
+	margin-top:50px;
+}
+/*區塊中的標題*/
+.homepage-banner {
+	font-size: 20px;
+	font-weight: bold;
+	height: 30px;
+	padding: 4px 4px 4px 16px;
+	text-align: left;
+}
+.homepage-block p {
+	font-size: 18px;
+	margin-bottom: 40px;
+	line-height: 1.5;
+}
+.homepage-block p a:link {
+	color: #FF9966;
+	text-decoration: underline;
+}
+.homepage-block p a:visited {
+	color: #FF9966;
+}
+.homepage-block p a:hover {
+	color: #E7E6E6;
+}
+

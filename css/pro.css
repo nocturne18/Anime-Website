@@ -1,0 +1,53 @@
+﻿html {    /*調背景和字體、字體顏色*/
+	background-color: #333333;
+	color: #E7E6E6;
+	font-family: 微軟正黑體;
+}
+#BandTable {    /*上方選擇分頁的那條*/
+	border-width: 0px;
+	border-color: #FFFFFF;
+	border-collapse: collapse;
+	background-color: #C8690A;
+	border-spacing: 3px;
+	font-weight: bolder;
+	font-size: 20px;
+	color: #E7E6E6;
+	font-variant: normal;
+	text-align: center;
+}
+.bander {  /*最上方網站名稱的地方*/
+	text-align: center;
+	font-size: xx-large;
+	font-family: 微軟正黑體;
+	font-weight: bolder;
+	vertical-align: middle;
+	color: #CCCCCC;
+}
+a:hover {    /*上方表格的超連結樣式*/
+	background-color: #FF9966;
+	text-decoration: none;
+}
+a:link {     /*上方表格的超連結樣式*/
+	color: #E7E6E6;
+	text-decoration: none;
+}
+a:visited {  /*上方表格的超連結樣式*/
+	color: #E7E6E6;
+	text-decoration: none;
+}
+.design_picture {    /*網站設計那頁的圖片*/
+	border-style: solid;
+	border-width: 5px;
+	text-align: center;
+}
+img {     /*所有圖片樣式*/
+	text-align: center;
+	position: relative;
+}
+.center {   /*置中*/
+	text-align: center;
+}
+p {    /*段落的樣式*/
+	font-size: large;
+	line-height: 30px;
+}

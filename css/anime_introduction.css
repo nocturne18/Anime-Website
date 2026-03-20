@@ -1,0 +1,554 @@
+﻿@media (max-width: 1024px) {
+  /* 屏幕不超過1024px時 */
+  #container {
+		margin-left:0%;
+		margin-right:0%;	
+		text-align: center;
+		display:flex;
+		overflow:auto;
+		position:relative;
+	}
+	/*包含整個動漫資訊、介紹、心得、觀看連結的區塊*/
+	#anime-one-block {
+		overflow:auto;
+	}
+
+	/*動漫相關資訊介紹*/
+	#anime-summary-block {
+		border: 1px solid #595959;
+		margin-left: 0;
+		margin-right: 0;
+		background-color: #262626;
+		text-align: center;
+		padding-bottom: 8px;
+		padding-top: 2px;
+		position:relative;
+	}
+	/*資訊介紹中的圖block*/
+	#anime-summary-img-block {
+		position: relative;
+		padding: 0 0 0 0;
+		height: 100%;
+		margin: 2px 4px 2px 4px;
+		width: 200px;
+		text-align: center;
+		overflow: hidden;
+		background-color: #404040;
+		display: inline-block;
+	}
+	/*動漫圖*/
+	#anime-summary-block img {
+		position: relative;
+	  	width: 90%;
+	  	height: 100%;
+	  	margin-top: 4px;
+	  	margin-bottom: 4px;
+	  	background-position: center;
+	  	background-repeat: no-repeat;
+	  	background-size: cover;
+		vertical-align: middle;
+	}
+	/*圖旁邊的動漫資訊block*/	
+	#anime-summary {
+		display: block;
+		width: 100%;
+		text-align: center;
+	}	
+	#anime-summary h1 {
+		font-size: x-large;
+		font-weight: bolder;
+		margin-bottom: 6px;
+	}
+	#anime-summary h2 {
+		font-size: medium;
+		font-weight: bolder;
+		color: #C0C0C0;
+		margin: 0;
+	}
+	/*動漫名字*/
+	#anime-summary-name {
+		display: inline-block;
+		width: 95%;
+		height: 100px;
+		margin: 0 0 0 0;
+		padding: 4px 0 4px 0;
+		text-align: left;
+		vertical-align: top;
+	}
+	/*動漫資訊介紹裡的字體*/	
+	#anime-summary-word {
+		display: inline-block;
+		width: 95%;
+		margin: 0%;
+		height: 200px;
+		padding: 8px 0 4px 0;
+		text-align: left;
+	}
+	/*動漫資訊表格*/
+	#anime-summary-table {
+		width: 100%;
+		height: 100%;
+	}
+	/*動漫資訊中間的分割線*/
+	#anime-summary hr{
+		width: 98%;
+		text-align: left;
+		border: 1px solid #929292;
+		margin-left: 0;
+	}
+	/*動漫資訊的儲存格樣式*/
+	#anime-summary-table td {
+		border-bottom-width: 1px;
+		border-bottom-style: dashed;
+		border-color: #929292;
+		width:50%;
+	}
+}
+@media (min-width: 1025px) and (max-width: 1500px) {
+  /* 屏幕界在1025px~1500px之間 */
+  /*下方同上*/
+  #container {
+		margin-left:10%;
+		margin-right:10%;	
+		text-align: center;
+		display:flex;
+		overflow:auto;
+		position:relative;
+	}
+	#anime-one-block {
+		overflow:auto;
+	}
+
+	/*動漫相關資訊介紹*/
+	#anime-summary-block {
+		border: 1px solid #595959;
+		margin-left: 0;
+		margin-right: 0;
+		background-color: #262626;
+		text-align: center;
+		padding-bottom: 8px;
+		padding-top: 2px;
+		align-items:center;
+		justify-content:center;
+		display:flex;
+	}
+	
+	#anime-summary-img-block {
+		position: relative;
+		padding: 0 0 0 0;
+		height: 100%;
+		margin: 2px 4px 2px 4px;
+		width: 20%;
+		text-align: center;
+		overflow: hidden;
+		background-color: #404040;
+		display: inline-block;
+	}
+	
+	#anime-summary-block img {
+		position: relative;
+	  	width: 90%;
+	  	height: 100%;
+	  	margin-top: 4px;
+	  	margin-bottom: 4px;
+	  	background-position: center;
+	  	background-repeat: no-repeat;
+	  	background-size: cover;
+		vertical-align: middle;
+	}
+	#anime-summary {
+		display: inline-block;
+		width: 78%;
+		text-align: center;
+	}	
+	#anime-summary h1 {
+		font-size: x-large;
+		font-weight: bolder;
+		margin-bottom: 6px;
+	}
+	#anime-summary h2 {
+		font-size: medium;
+		font-weight: bolder;
+		color: #C0C0C0;
+		margin: 0;
+	}
+	#anime-summary-name {
+		display: inline-block;
+		width: 95%;
+		height: 100px;
+		margin: 0 0 0 0;
+		padding: 4px 0 4px 0;
+		text-align: left;
+		vertical-align: top;
+		font-size: x-large;
+	}	
+	#anime-summary-word {
+		display: inline-block;
+		width: 95%;
+		margin: 0%;
+		height: 200px;
+		padding: 8px 0 4px 0;
+		text-align: left;
+	}
+	#anime-summary-table {
+		width: 80%;
+		height: 100%;
+	}
+	#anime-summary hr{
+		width: 80%;
+		text-align: left;
+		border: 1px solid #929292;
+		margin-left: 0;
+	}
+	#anime-summary-table td {
+		border-bottom-width: 1px;
+		border-bottom-style: dashed;
+		border-color: #929292;
+		width:50%;
+	}
+}
+@media (min-width: 1501px) {
+  /* 屏幕在1500px以上 */
+	#container {
+		margin-left:20%;
+		margin-right:20%;	
+		text-align: center;
+		display:flex;
+		overflow:auto;
+		position:relative;
+	}
+	#anime-one-block {
+	overflow:auto;
+	}
+
+	/*動漫相關資訊介紹*/
+	#anime-summary-block {
+		border: 1px solid #595959;
+		margin-left: 0;
+		margin-right: 0;
+		background-color: #262626;
+		text-align: center;
+		padding-bottom: 8px;
+		padding-top: 2px;
+		align-items:center;
+		justify-content:center;
+		display:flex;
+	}
+	
+	#anime-summary-img-block {
+		position: relative;
+		padding: 0 0 0 0;
+		height: 100%;
+		margin: 2px 4px 2px 4px;
+		width: 20%;
+		text-align: center;
+		overflow: hidden;
+		background-color: #404040;
+		display: inline-block;
+	}
+	
+	#anime-summary-block img {
+		position: relative;
+	  	width: 90%;
+	  	height: 100%;
+	  	margin-top: 4px;
+	  	margin-bottom: 4px;
+	  	background-position: center;
+	  	background-repeat: no-repeat;
+	  	background-size: cover;
+		vertical-align: middle;
+	}
+	#anime-summary {
+		display: inline-block;
+		width: 78%;
+		text-align: center;
+	}	
+	#anime-summary h1 {
+		font-size: x-large;
+		font-weight: bolder;
+		margin-bottom: 6px;
+	}
+	#anime-summary h2 {
+		font-size: medium;
+		font-weight: bolder;
+		color: #C0C0C0;
+		margin: 0;
+	}
+	#anime-summary-name {
+		display: inline-block;
+		width: 95%;
+		height: 100px;
+		margin: 0 0 0 0;
+		padding: 4px 0 4px 0;
+		text-align: left;
+		vertical-align: top;
+		font-size: x-large;
+	}	
+	#anime-summary-word {
+		display: inline-block;
+		width: 95%;
+		margin: 0%;
+		height: 200px;
+		padding: 8px 0 4px 0;
+		text-align: left;
+	}
+	#anime-summary-table {
+		width: 80%;
+		height: 100%;
+	}
+	#anime-summary hr{
+		width: 80%;
+		text-align: left;
+		border: 1px solid #929292;
+		margin-left: 0;
+	}
+	#anime-summary-table td {
+		border-bottom-width: 1px;
+		border-bottom-style: dashed;
+		border-color: #929292;
+		width:50%;
+	}
+}
+
+
+/*觀後介紹、心得區*/
+/*橘色那條標題*/
+.anime-thoughts-banner {
+	background-color: #C8690A;
+	font-size: 20px;
+	font-weight: bold;
+	height: 30px;
+	margin-top: 70px;
+	padding: 4px 4px 4px 16px;
+	vertical-align: middle;
+	text-align: left;
+}
+/*下方深灰色的文字區塊*/
+.word-block {
+	border: 1px solid #595959;
+	background-color: #262626;
+	padding: 8px 20px 8px 20px;
+	text-align: center;
+}
+/*文字區塊裡的title*/
+.word-block .title {
+	text-decoration: underline;
+	font-weight: bolder;
+}
+.word-block p {
+font-size: 18px;
+	margin-bottom: 40px;
+	line-height: 1.5;
+}
+.word-block p a:link {
+	color: #FF9966;
+	text-decoration: underline;
+}
+.word-block p a:visited {
+	color: #FF9966;
+}
+.word-block p a:hover {
+	color: #E7E6E6;
+}
+@media (max-width: 600px) {
+	/*文字區塊中的影片table*/
+	.video-table {
+		width:100%;
+		text-align: center;
+	}
+	/*文字區塊中的圖片*/
+	.word-block img {
+		width:95%;
+	}
+}
+@media (min-width: 601px) {
+	/*同上*/
+	.video-table {
+		width:560px;
+		text-align: center;
+	}
+	.word-block img {
+		width:60%;
+	}
+}
+
+.video-table a:hover {
+	background:none;
+}
+.video-table td {
+	padding:0;
+}
+/*放影片的框架上面的標籤，切換影片用，控制他的大小*/
+.iframe-tag {
+	width: 85px;
+}
+/*切換影片的按鈕*/
+.iframe-tag button {
+	border-radius: 50px 50px 0px 0px / 50px 50px 0px 0px;
+	background-color: #FF9966;
+	color: #E7E6E6;
+	width:100%;
+	margin: 0;
+	border: none;
+	font-size: medium;
+	cursor:pointer;
+
+}
+.iframe-tag button:hover {
+	border-radius: 50px 50px 0px 0px / 50px 50px 0px 0px;
+	background-color: #C8690A;
+}
+/*文字區塊裡的框架*/
+.word-block iframe {
+	border: 5px double #FF9966;
+	width: 100%;
+	height: 315px;
+	margin: 0;
+}
+/*暴雷提醒的反白*/
+.spoiler-alert {
+	background-color: #131313;
+	color: #131313;
+}
+/*暴雷提醒的hover*/
+a:hover.spoiler-alert {
+	background-color: #262626;
+	color: #DFDDDD;
+}
+
+
+
+/*動漫觀看連結區*/
+/*動漫觀看連結大區塊(控制箭頭用)*/
+#anime-watch-block-1 {
+	border: 1px solid #595959;
+	background-color: #262626;
+	padding: 8px 20px 8px 20px;
+	margin-bottom: 50px;
+	text-align: left;
+	position:relative;
+	overflow:hidden;
+}
+/*動漫觀看連結小區塊*/
+#anime-watch-block {
+	text-align: left;
+	position:relative;
+	overflow:hidden;
+}
+/*框住所有動漫的block*/
+#anime-episode-block {
+	 position: relative;
+     width: fit-content;
+     display: flex;
+}
+/*控制左右滑動的按鈕*/
+#anime-watch-block-1 .scroll-button {
+	border-radius: 20%;
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	background-color: #454545;
+	border: none;
+	font-size: x-large;
+	color: #DFDDDD;
+	border: 1px #595959 solid;
+	opacity: 0.8;
+	cursor: pointer;
+}
+/*左右滑動按鈕的hover*/
+#anime-watch-block-1 .scroll-button:hover {
+	opacity: 1;
+}
+/*左邊按鈕*/
+#anime-watch-block-1 .left {
+  left: 0;
+  z-index:99;
+}
+/*右邊按鈕*/
+#anime-watch-block-1 .right {
+  right: 0;
+  z-index:99;
+}
+/*單季動漫block*/
+.anime-block {
+	border-radius: 3px;
+	position: relative;
+	display: inline-block;
+	width: 200px;
+	overflow: hidden;
+	margin: 0 4px 8px 4px;
+	background-color: #5A5656;
+}
+/*動漫圖block*/
+.anime-img-block{
+	position: relative;
+	padding: 0 0 0 0;
+	height: 250px;
+	overflow: hidden;
+	margin: 0 0 0 0;
+}
+/*動漫圖*/
+.anime-img {
+	position: absolute;
+  	width: 100%;
+  	height: 100%;
+  	background-position: center;
+  	background-repeat: no-repeat;
+  	background-size: cover;
+}
+.anime-img-block img:hover {
+	transition-duration: 500ms;
+  	transform: scale(1.2);
+}
+/*動漫資訊block*/
+.anime-info-block{
+	position: relative;
+	padding: 4px 4px 4px 4px;
+	height: 50px;
+	overflow: hidden;
+	margin: 2px 2px 2px 2px;	
+}
+/*動漫名*/
+.anime-name {
+	overflow: hidden;
+	height: 20px;
+}
+/*動漫類別*/
+.anime-cat {
+	display: inline-block;
+	font-size: small;
+	width: 70%;
+	margin: 13px 0 0 0;
+	color: #CCCCCC;
+}
+/*動漫共幾集*/
+.anime-episode {
+	display: inline-block;
+	font-size: small;
+	width: 25%;
+	text-align: right;
+	margin: 13px 0 0 0;
+	color: #CCCCCC;	
+}
+
+
+/*回到頁面上方*/
+#to-top-arrow {
+	border-radius: 20%;
+	position: fixed;
+	height: 75px;
+	width: 75px;
+	right: 10px;
+	bottom: 10px;
+	background-color: #5A5656;
+	font-size: xx-large;
+	text-align: center;
+	line-height: 50px;
+	font-weight: bolder;
+	border-width: 0px;
+	color: #DFDDDD;
+	opacity:0.8;
+}
+#to-top-arrow:hover {
+	opacity:1;
+}

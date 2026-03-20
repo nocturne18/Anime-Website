@@ -1,0 +1,116 @@
+﻿@media (max-width: 1024px) {
+  /* 屏幕不超過1024px時 */
+	#container {
+		margin-top:30px;
+		text-align: center;
+		margin-left:0%;
+		margin-right:0%;
+	}
+}
+@media (min-width: 1025px) {
+  /* 屏幕在1025px以上 */
+	#container {
+		margin-top:30px;
+		text-align: center;
+		margin-left:10%;
+		margin-right:10%;
+	}
+}
+
+/*動漫類別的按鈕*/
+/*按鈕的表格*/
+#category-button-table {
+	margin: 16px 8% 0 0;
+	margin-bottom: 50px;
+	display: block;
+	line-height: 50px;
+}
+/*按鈕的hover*/
+#category-button-table button:hover {
+	background-color: #808080;
+	cursor: pointer;
+}
+/*按鈕本體*/
+#category-button-table button {
+	border-style: none;
+	background-color: #767171;
+	border-radius: 5px;
+	font-size: small;
+	text-align: center;
+	height: 40px;
+	width: 60px;
+	display: inline-block;
+	margin: 0 4px 0 4px;
+	vertical-align: middle;
+	color: #E7E6E6;
+}
+/*包含全部動漫block的區塊*/
+.anime-list {
+	text-align: left;
+	margin-top:50px;
+}
+/*每個動漫的block*/
+.anime-block {
+	border-radius: 3px;
+	position: relative;
+	display: inline-block;
+	width:200px;
+	overflow: hidden;
+	margin: 0 4px 8px 4px;
+	background-color: #5A5656;
+}
+/*動漫block中的圖block*/
+.anime-img-block{
+	position: relative;
+	padding: 0 0 0 0;
+	height: 250px;
+	overflow: hidden;
+	margin: 0 0 0 0;
+}
+/*動漫圖*/
+.anime-img {
+	position: absolute;
+  	width: 100%;
+  	height: 100%;
+  	background-position: center;
+  	background-repeat: no-repeat;
+  	background-size: cover;
+}
+.anime-img-block img:hover {
+	transition-duration: 500ms;
+  	transform: scale(1.2);
+}
+/*動漫資訊區塊*/
+.anime-info-block{
+	position: relative;
+	padding: 4px 4px 4px 4px;
+	height: 50px;
+	overflow: hidden;
+	margin: 2px 2px 2px 2px;	
+}
+/*動漫名字區塊*/
+.anime-name {
+	overflow: hidden;
+	height: 20px;
+}
+/*動漫類別區塊*/
+.anime-cat {
+	display: inline-block;
+	font-size: small;
+	width: 70%;
+	margin: 13px 0 0 0;
+	color: #CCCCCC;
+}
+/*動漫連載or完結區塊*/
+.anime-episode {
+	display: inline-block;
+	font-size: small;
+	width: 25%;
+	text-align: right;
+	margin: 13px 0 0 0;
+	color: #CCCCCC;	
+}
+/*中間那條分割線*/
+#container hr {
+	margin: 50px 0;
+}

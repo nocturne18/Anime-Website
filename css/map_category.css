@@ -1,0 +1,57 @@
+﻿/*我的container*/
+#block {
+	margin-left: 10%;
+	margin-right: 10%;
+	display: inline-block;
+}
+
+/*框住我的地圖所有元素的block*/
+#map-block {
+	position: relative;
+	margin-top: 100px;
+	margin-left: 0;
+	margin-right: 0;
+	display:flex;
+}
+/*放我的草地用的block(累到忘記改id的命名)*/
+#anime-summary-img-block {
+	position: relative;
+	margin: auto;
+	overflow: hidden;
+	display: inline-block;
+}
+/*我的草地圖*/
+#grass-img {
+	margin: 0px;
+	position: relative;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	height: 100%;
+	width: 100%;
+}
+/*那些動漫類別圖的block*/
+#map-block .category-img-block {
+	position: absolute;
+	height: 20%;
+	aspect-ratio: 1/1;
+	overflow: hidden;	
+}
+/*類別圖*/
+.category-img-block img {
+	border-radius: 40%;
+	position: absolute;
+	width: 100%;
+	aspect-ratio: 1/1;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	z-index: 999;
+	margin: auto;
+}
+/*圖的hover*/
+.category-img-block img:hover {
+	box-shadow: 0px -20px 30px 10px orange inset;
+	transition-duration: 500ms;
+  	transform: scale(1.2);
+}
